@@ -3,7 +3,7 @@ import React from 'react';
 import Hero from '../components/Hero';
 import Explore from '../components/Explore';
 import Testimonials from '../components/Testimonials';
-import Team from '../components/Team';
+
 import Contact from '../components/Contact';
 
 const HomePage = () => {
@@ -12,7 +12,7 @@ const HomePage = () => {
       <Hero />
       <Explore />
       <Testimonials />
-      <Team />
+
       <Contact />
     </>
   );

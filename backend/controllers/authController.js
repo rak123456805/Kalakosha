@@ -61,7 +61,7 @@ const registerArtist = async (req, res) => {
     } catch (error) {
       // If upload fails, we can log the error but still proceed with default image
       console.error('Cloudinary upload failed:', error);
-      throw new CustomError.InternalServerError('Image upload failed');
+      throw new CustomError.CustomAPIError('Image upload failed');
     }
   }
 

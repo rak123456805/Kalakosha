@@ -57,9 +57,6 @@ src/
    - Carousel with navigation arrows
    - Avatar, name, role, and quote display
 
-4. **Team Section**
-   - Four team member profiles
-   - Circular avatars with names and roles
 
 5. **Contact Section**
    - Two-column layout with contact details and heritage image

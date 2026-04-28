@@ -75,7 +75,7 @@ app.use(express.urlencoded({ extended: true }));
 app.use(cookieParser(process.env.JWT_SECRET));
 
 // File Upload Middleware
-app.use(fileUpload({ useTempFiles: true }));
+app.use(fileUpload({ useTempFiles: true, tempFileDir: path.join(__dirname, 'tmp') }));
 
 // Static assets (if needed)
 app.use(express.static(path.join(__dirname, "public")));
